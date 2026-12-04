@@ -1,0 +1,7 @@
+*.class
+*.log
+build/
+input/
+logs/
+output/
+log-analyzer.jar
