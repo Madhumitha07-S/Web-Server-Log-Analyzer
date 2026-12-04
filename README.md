@@ -159,5 +159,3 @@ Future Enhancements
 **Important:** These instructions assume Hadoop is already installed and configured, as it is in your environment. Also, the web server should remain running in its own terminal while you generate requests.
 
 Save with **Ctrl + O**, Enter, then **Ctrl + X**.
-
-Tell me when done.
